@@ -1,0 +1,94 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36915.13 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Services", "Services", "{02EA681E-C7D8-13C7-8484-4AC65E1B71E8}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "AuthService", "AuthService", "{BC8CECE2-97EC-422E-8CD7-2FFE67357915}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SmartRecruitment.AuthService.Domain", "SmartRecruitment.AuthService.Domain\SmartRecruitment.AuthService.Domain.csproj", "{982CD121-2DEA-4999-9640-5B4E03036A0E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SmartRecruitment.AuthService.Application", "SmartRecruitment.AuthService.Application\SmartRecruitment.AuthService.Application.csproj", "{4EBB2A94-513B-4CA2-B037-37BAA2CEDDA8}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SmartRecruitment.AuthService.Infrastructure", "SmartRecruitment.AuthService.Infrastructure\SmartRecruitment.AuthService.Infrastructure.csproj", "{40421438-C99A-4A0E-AA27-487E0EF5A663}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SmartRecruitment.AuthService.API", "SmartRecruitment.AuthService.API\SmartRecruitment.AuthService.API.csproj", "{52470909-9ADC-4E15-82D5-78F8517A8BC1}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "JobService", "JobService", "{38F3119A-2A7E-4F2D-BF69-3650C26183C0}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "ApplicationService", "ApplicationService", "{AB7C5AD3-EDF5-4895-AC66-266624AD7664}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "ResumeService", "ResumeService", "{7AA59D2F-D7B2-48AC-8AD6-007A3799FE5D}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "NotificationService", "NotificationService", "{8971931D-A104-4C0D-92DA-500176EABC5C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SmartRecruitment.JobService.API", "SmartRecruitment.JobService.API\SmartRecruitment.JobService.API.csproj", "{2F1C6C06-1CF8-4DFB-A451-6C81014F6FE3}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SmartRecruitment.JobService.Application", "SmartRecruitment.JobService.Application\SmartRecruitment.JobService.Application.csproj", "{D892C263-B687-489F-84FE-6318EB00233B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SmartRecruitment.JobService.Domain", "SmartRecruitment.JobService.Domain\SmartRecruitment.JobService.Domain.csproj", "{7B48CBF1-0875-4BA5-9BB9-92BED153DABF}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SmartRecruitment.JobService.Infrastructure", "SmartRecruitment.JobService.Infrastructure\SmartRecruitment.JobService.Infrastructure.csproj", "{F8A07EC2-8F79-423E-8555-65F3A102F3A5}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{982CD121-2DEA-4999-9640-5B4E03036A0E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{982CD121-2DEA-4999-9640-5B4E03036A0E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{982CD121-2DEA-4999-9640-5B4E03036A0E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{982CD121-2DEA-4999-9640-5B4E03036A0E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{4EBB2A94-513B-4CA2-B037-37BAA2CEDDA8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4EBB2A94-513B-4CA2-B037-37BAA2CEDDA8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4EBB2A94-513B-4CA2-B037-37BAA2CEDDA8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4EBB2A94-513B-4CA2-B037-37BAA2CEDDA8}.Release|Any CPU.Build.0 = Release|Any CPU
+		{40421438-C99A-4A0E-AA27-487E0EF5A663}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{40421438-C99A-4A0E-AA27-487E0EF5A663}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{40421438-C99A-4A0E-AA27-487E0EF5A663}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{40421438-C99A-4A0E-AA27-487E0EF5A663}.Release|Any CPU.Build.0 = Release|Any CPU
+		{52470909-9ADC-4E15-82D5-78F8517A8BC1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{52470909-9ADC-4E15-82D5-78F8517A8BC1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{52470909-9ADC-4E15-82D5-78F8517A8BC1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{52470909-9ADC-4E15-82D5-78F8517A8BC1}.Release|Any CPU.Build.0 = Release|Any CPU
+		{2F1C6C06-1CF8-4DFB-A451-6C81014F6FE3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2F1C6C06-1CF8-4DFB-A451-6C81014F6FE3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2F1C6C06-1CF8-4DFB-A451-6C81014F6FE3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2F1C6C06-1CF8-4DFB-A451-6C81014F6FE3}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D892C263-B687-489F-84FE-6318EB00233B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D892C263-B687-489F-84FE-6318EB00233B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D892C263-B687-489F-84FE-6318EB00233B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D892C263-B687-489F-84FE-6318EB00233B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7B48CBF1-0875-4BA5-9BB9-92BED153DABF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7B48CBF1-0875-4BA5-9BB9-92BED153DABF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7B48CBF1-0875-4BA5-9BB9-92BED153DABF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7B48CBF1-0875-4BA5-9BB9-92BED153DABF}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F8A07EC2-8F79-423E-8555-65F3A102F3A5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F8A07EC2-8F79-423E-8555-65F3A102F3A5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F8A07EC2-8F79-423E-8555-65F3A102F3A5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F8A07EC2-8F79-423E-8555-65F3A102F3A5}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{BC8CECE2-97EC-422E-8CD7-2FFE67357915} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{982CD121-2DEA-4999-9640-5B4E03036A0E} = {BC8CECE2-97EC-422E-8CD7-2FFE67357915}
+		{4EBB2A94-513B-4CA2-B037-37BAA2CEDDA8} = {BC8CECE2-97EC-422E-8CD7-2FFE67357915}
+		{40421438-C99A-4A0E-AA27-487E0EF5A663} = {BC8CECE2-97EC-422E-8CD7-2FFE67357915}
+		{52470909-9ADC-4E15-82D5-78F8517A8BC1} = {BC8CECE2-97EC-422E-8CD7-2FFE67357915}
+		{38F3119A-2A7E-4F2D-BF69-3650C26183C0} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{AB7C5AD3-EDF5-4895-AC66-266624AD7664} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{7AA59D2F-D7B2-48AC-8AD6-007A3799FE5D} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{8971931D-A104-4C0D-92DA-500176EABC5C} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{2F1C6C06-1CF8-4DFB-A451-6C81014F6FE3} = {38F3119A-2A7E-4F2D-BF69-3650C26183C0}
+		{D892C263-B687-489F-84FE-6318EB00233B} = {38F3119A-2A7E-4F2D-BF69-3650C26183C0}
+		{7B48CBF1-0875-4BA5-9BB9-92BED153DABF} = {38F3119A-2A7E-4F2D-BF69-3650C26183C0}
+		{F8A07EC2-8F79-423E-8555-65F3A102F3A5} = {38F3119A-2A7E-4F2D-BF69-3650C26183C0}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {47384030-BB24-4ADB-B18F-E40E39D41491}
+	EndGlobalSection
+EndGlobal

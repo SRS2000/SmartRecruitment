@@ -1,0 +1,20 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Folder Include="Controllers\" />
+    <Folder Include="Middlewares\" />
+    <Folder Include="Extensions\" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\SmartRecruitment.AuthService.Application\SmartRecruitment.AuthService.Application.csproj" />
+    <ProjectReference Include="..\SmartRecruitment.AuthService.Infrastructure\SmartRecruitment.AuthService.Infrastructure.csproj" />
+  </ItemGroup>
+
+</Project>
